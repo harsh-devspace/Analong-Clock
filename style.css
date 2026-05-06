@@ -18,32 +18,32 @@ body {
     position: relative;
 }
 
-.clock{
+.clock {
     width: 300px;
     height: 300px;
-    background: transparent; 
+    background: transparent;
     border: 3px solid #989898;
     border-radius: 50%;
     box-shadow: rgba(6, 24, 44, 0.4) 0px 0px 0px 2px, rgba(6, 24, 44, 0.65) 0px 4px 6px -1px, rgba(255, 255, 255, 0.08) 0px 1px 0px inset;
     display: flex;
     justify-content: center;
-    align-items: center; 
+    align-items: center;
 }
 
-.clock span{
+.clock span {
     position: absolute;
     transform: rotate(calc(30deg * var(--i)));
     inset: 20px;
     text-align: center;
 }
 
-.clock span b{
+.clock span b {
     transform: rotate(calc(-30deg * var(--i)));
     display: inline-block;
     font-size: x-large;
 }
 
-.clock::before{
+.clock::before {
     content: '';
     position: absolute;
     height: 8px;
@@ -53,40 +53,17 @@ body {
     z-index: 2;
 }
 
-.hand{
+.hand {
     position: absolute;
     display: flex;
     justify-content: center;
     align-items: flex-end;
 }
 
-.hand i{
+.hand i {
     position: absolute;
     height: var(--h);
     width: 3px;
     background-color: var(--clr);
     border-radius: 8px;
-}
-
-@media (max-width: 768px) {
-    .clock{
-        width: 250px;
-        height: 250px;
-    }
-
-    .clock span b{
-        font-size: 20px;
-    }
-
-    #hr i{
-        height: 65px !important;
-    }
-
-    #min i{
-        height: 75px !important;
-    }
-
-    #sec i{
-        height: 85px !important;
-    }
 }
